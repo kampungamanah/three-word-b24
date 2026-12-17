@@ -32,6 +32,8 @@ A broken deploy is a bad night. A broken rollback is the moment the bad night lo
 
 `main.py` validates the form before writing — exactly three words before the parenthesis, a non-empty reason, at most 140 characters — then writes the line to `/output/entry.txt` as UTF-8 with no trailing newline.
 
+**Form guard:** the check also rejects any line containing a newline, requires exactly one parenthetical, and the write is atomic — staged in a temp file, forced to mode 0644, renamed into place, then read back and compared byte-for-byte against the alert so a malformed or partial entry can never reach disk.
+
 ```sh
 python3 -P -s main.py
 cat /output/entry.txt
