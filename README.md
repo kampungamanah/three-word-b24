@@ -1,8 +1,8 @@
 # Rollback Failed Too
 
-[![Last commit](https://img.shields.io/github/last-commit/kampungamanah/three-word-b24)](https://github.com/kampungamanah/three-word-b24/commits)
-[![Repo size](https://img.shields.io/github/repo-size/kampungamanah/three-word-b24)](https://github.com/kampungamanah/three-word-b24)
-[![License](https://img.shields.io/github/license/kampungamanah/three-word-b24)](LICENSE)
+[![make.fun](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/kampungamanah/three-word-b24/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
+[![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/kampungamanah/three-word-b24/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
 A make.fun entry for [The Funniest Three-Word Production Outage Alert](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318). The brief is brutally small: one line, no more than 140 characters, holding a three-word production outage alert and a brief reason in parentheses. The judge checks the form first, then rewards whichever line gets the sharpest laugh out of engineers reading it mid-incident.
 
